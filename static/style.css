@@ -1,0 +1,15 @@
+body {
+  background: #f7f8fa;
+}
+
+.card {
+  border-radius: 14px;
+}
+
+.btn {
+  border-radius: 10px;
+}
+
+.table thead th {
+  white-space: nowrap;
+}
